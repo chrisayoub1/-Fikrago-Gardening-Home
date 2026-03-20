@@ -54,3 +54,6 @@ server.log
 .zscripts/*.log
 .zscripts/*.pid
 .zscripts/*.out.log
+
+# Local SQLite database (generated/seeded locally)
+/db/*.db
